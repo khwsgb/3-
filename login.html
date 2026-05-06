@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Вход — CodeLearn</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container header-content">
+            <div class="logo">CodeLearn</div>
+            <nav class="nav">
+                <a href="index.html">Главная</a>
+                <a href="courses.html">Курсы</a>
+                <a href="about.html">О нас</a>
+                <a href="community.html">Сообщество</a>
+                <a href="login.html" class="btn-login">Войти</a>
+            </nav>
+        </div>
+    </header>
+    <main class="container" style="padding: 80px 0; display: flex; justify-content: center;">
+        <div class="course-card" style="max-width: 400px; width: 100%; text-align: center;">
+            <h2 style="margin-bottom: 20px; color: var(--primary);">Вход в аккаунт</h2>
+            <form style="display: flex; flex-direction: column; gap: 15px;">
+                <input type="email" placeholder="Email" required style="padding: 12px; border: 1px solid #E2E8F0; border-radius: 8px; font-size: 16px;">
+                <input type="password" placeholder="Пароль" required style="padding: 12px; border: 1px solid #E2E8F0; border-radius: 8px; font-size: 16px;">
+                <button type="submit" class="btn-primary" style="border: none; cursor: pointer; width: 100%;">Войти</button>
+            </form>
+            <p style="margin-top: 20px; color: var(--text-secondary); font-size: 14px;">Нет аккаунта? <a href="#" style="color: var(--primary); text-decoration: none;">Зарегистрироваться</a></p>
+        </div>
+    </main>
+    <footer class="footer"><div class="container"><p>© 2026 CodeLearn. Практическая работа 3. Панов А.С.</p></div></footer>
+</body>
+</html>
